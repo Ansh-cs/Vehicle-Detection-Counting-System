@@ -1,9 +1,9 @@
 
-# Traffic AI – Vehicle Detection and Counting System
+# Vehicle Detection and Counting System
 
 ## Overview
 
-Traffic AI is a Python-based desktop application that uses computer vision to detect and count vehicles in traffic images.
+Vehicle Detection and Counting System is a Python-based desktop application that uses computer vision to detect and count vehicles in traffic images.
 
 The application uses a pretrained YOLO11n model to identify vehicles and displays the detection results through a graphical user interface built with CustomTkinter.
 
@@ -36,7 +36,7 @@ The application currently counts:
 ## Project Structure
 
 ```text
-Traffic_AI/
+Vehicle Detection and Counting System/
 │
 ├── main.py
 ├── detector.py
