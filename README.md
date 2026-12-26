@@ -57,4 +57,4 @@ This project currently supports image-based vehicle detection and counting. It d
 
 ## Author
 
-Developed by Abhay Kumar
+Developed by Ansh
